@@ -6,7 +6,7 @@ Ce fichier est lu automatiquement par Claude Code quand il travaille dans ce dos
 Plume est une plateforme de remise à niveau pour reprendre des études universitaires : français (pilier principal), anglais, mathématiques, physique, chimie, biologie, culture générale. Le cahier des charges complet est dans `docs/cahier-des-charges.md` : lis-le avant toute tâche importante.
 
 ## Qui je suis
-Je débute en programmation et j'apprends en construisant ce projet. Le français n'est pas ma langue maternelle.
+Je débute en programmation et j'apprends en construisant ce projet. 
 
 ## Comment travailler avec moi
 - Réponds **en français**, avec des phrases simples et courtes.
